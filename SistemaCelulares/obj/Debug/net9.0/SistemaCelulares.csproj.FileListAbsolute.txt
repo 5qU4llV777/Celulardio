@@ -1,0 +1,14 @@
+D:\VSCODE\Celulardio\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.exe
+D:\VSCODE\Celulardio\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.deps.json
+D:\VSCODE\Celulardio\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.runtimeconfig.json
+D:\VSCODE\Celulardio\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.dll
+D:\VSCODE\Celulardio\SistemaCelulares\bin\Debug\net9.0\SistemaCelulares.pdb
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.AssemblyInfoInputs.cache
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.AssemblyInfo.cs
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.csproj.CoreCompileInputs.cache
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.dll
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\refint\SistemaCelulares.dll
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.pdb
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\SistemaCelulares.genruntimeconfig.cache
+D:\VSCODE\Celulardio\SistemaCelulares\obj\Debug\net9.0\ref\SistemaCelulares.dll
